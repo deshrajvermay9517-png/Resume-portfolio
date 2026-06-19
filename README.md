@@ -1,6 +1,9 @@
 # Resume Web Page
 
-This is a personal resume webpage built using HTML and CSS.
+A responsive personal resume webpage built using HTML5 and CSS3.
+
+## Live Demo
+[Click here to view the project](https://deshrajvermay9517-png.github.io/Resume-portfolio/)
 
 ## Features
 - Semantic HTML structure
@@ -15,13 +18,6 @@ This is a personal resume webpage built using HTML and CSS.
 ## Tech Stack
 - HTML5
 - CSS3
-
-## Sections
-- About Me
-- Skills
-- Projects
-- Education
-- Contact
 
 ## Learning Outcomes
 Through this project, I practiced semantic HTML, forms, tables, SEO basics, accessibility, and responsive CSS design.
